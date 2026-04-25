@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Villa Serene</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: rgb(59, 56, 56); /* Deep charcoal */
+            --secondary-color: rgb(241, 234, 234); /* Muted champagne gold */
+            --background-color: white; /* Creamy off-white */
+            --text-color:rgb(247, 241, 241);
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;292185
+            background-color: var(--background-color);
+            color: var(--text-color);
+        }
+
+        header {
+            
+            display: grid;
+            grid-template-columns: 50% 50%;
+            align-items: center;
+            padding: 40px 60px; /* More padding for a spacious feel */
+            background-color: white;
+            box-shadow: 0 10px 20px white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: first baseline;
+            margin-left: 70px;
+        }
+
+        nav a {
+            color: black;
+            text-decoration: none;
+            padding-left: 40px; /* Increased spacing between links */
+            font-weight: 5%;
+            letter-spacing: 0.5px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            text-align: initial;
+            color: var(--secondary-color);
+            text-decoration: underline;
+            color: goldenrod;
+        }
+
+        .logo-img {
+            max-width:400px;
+            height: 200px;
+            filter:white;
+        }
+
+        /* Elite Typography */
+        h2, h5 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 200;
+            color: var(--primary-color);
+        }
+
+        /* Carousel */
+        .carousel-inner img {
+            height: 600px; /* Taller carousel for a grander view */
+            object: fit 0;;
+            border-radius: 10px;
+        }
+        .carousel-caption {
+            background: linear-gradient(to top, rgba(238, 234, 234, 0.7) 0%, rgba(0, 0, 0, 0) 100%);
+            border-radius: 15px;
+            padding: 0;
+            bottom: 0;
+            width: 100%;
+            left: 0;
+            right: 0;
+        }
+        .carousel-caption h5 {
+            color: #fff;
+            font-size: 2rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+        }
+
+        /* Cards with refined details */
+        .card {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            background-color: #fff;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 32px rgba(0, 0, 0, 0.15);
+        }
+        .card img {
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px 15px 0 0;
+            transition: transform 0.4s ease;
+        }
+        .card:hover .card-img-top {
+            transform: scale(1.05);
+        }
+        .card-body {
+            padding: 25px;
+            text-align: center;
+        }
+        .card-title {
+            margin-bottom: 10px;
+        }
+
+        /* Buttons */
+        .btn-outline-primary {
+            color: black;
+            border-color:blue;
+            font-weight: 600;
+            padding: 10px 25px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        .btn-outline-primary:hover {
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            box-shadow: 0 5px 15px rgba(216, 194, 158, 0.6);
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 40px 0;
+        }
+        .footer h5 {
+            font-weight: 600;
+            color: #fff;
+            font-family: 'Poppins', sans-serif;
+        }
+        .footer a {
+            color: #ccbcbc;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+        .footer a:hover {
+            color:white;
+        }
+        .social-icons a {
+            font-size: 30px;
+            margin: 5px;
+            color: #3004f5;
+            transition: color 0.3s ease;
+        }
+        .social-icons a:hover {
+            color: var(--secondary-color);
+        }
+        .footer-bottom {
+            padding-top: 30px;
+            font-size: 14px;
+            color: #f1eff5;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img alt="saffronstays logo" class="logo-img" src="https://ik.imagekit.io/5tgxhsqev/saffronstays-media/website/Logo.svg?tr=">
+        <nav>
+            <h5>
+                <a href="#">Categories</a>
+                <a href="#">Contact Us</a>
+                <a href="#">Destination</a>
+                <a href="#">Collection</a>
+            </h5>
+        </nav>
+    </header>
+
+    <div id="villaCarousel" class="carousel slide container my-5" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="m1.jpg" class="d-block w-100" alt="Villa Beach View">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Villa Beach View</h5>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="m2.jpg" class="d-block w-100" alt="Villa Pool">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Villa Pool</h5>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="m3.jpg" class="d-block w-100" alt="Villa Interior">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Villa Interior</h5>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#villaCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#villaCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <section class="container my-5">
+        <h2 class="text-center">Our Villas</h2>
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="a1.jpg" class="card-img-top" alt="Villa Sea Breeze">
+                    <div class="card-body">
+                        <h5 class="card-title">Villa Sea Breeze</h5>
+                        <p class="card-text">$200 / night</p>
+                        <p class="card-text">Villa Seabreeze, a luxury property overlooking the sea is a 3-storey building giving you complete access to the wonderful tropical breeze. Nature in all its beauty can be relished at Seabreeze villa in Goa.</p>
+                        <a href="#" class="btn btn-outline-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="a2.jpg" class="card-img-top" alt="Villa Sunset View">
+                    <div class="card-body">
+                        <h5 class="card-title">Villa Sunset View</h5>
+                        <p class="card-text">$250 / night</p>
+                        <p class="card-text"> Villa Sunset View also features a range of facilities and services to enhance guests' experiences. There is a swimming pool where guests can relax and cool off after a day of exploring the area.
+Source.</p>
+                        <a href="#" class="btn btn-outline-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="a3.jpg" class="card-img-top" alt="Villa Mountain Top">
+                    <div class="card-body">
+                        <h5 class="card-title">Villa Mountain Top</h5>
+                        <p class="card-text">$180 / night</p>
+                         <p class="card-text">
+Mountain Top Villa is one of Jamaica's best kept secret and one of the best shared property located in Mandeville Manchester at lot 6 Avondale Heights.</p>
+                        <a href="#" class="btn btn-outline-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer text-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>About Villa</h5>
+                    <p>Luxury villa rentals with stunning views, private pools, and modern comfort. Escape to paradise today.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Villas</a></li>
+                        <li><a href="#">Booking</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Follow Us</h5>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom mt-4">
+                &copy; 2025 Villa Paradise. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
